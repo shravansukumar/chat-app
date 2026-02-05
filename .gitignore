@@ -1,0 +1,42 @@
+# ========================
+# General
+# ========================
+.DS_Store
+.env
+.env.*
+
+# ========================
+# Frontend (React / Vite)
+# ========================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+frontend/.env.*
+
+# ========================
+# Backend (FastAPI / Python)
+# ========================
+api/__pycache__/
+api/*.pyc
+api/.env
+api/.env.*
+api/venv/
+api/.venv/
+api/.python-version
+
+# HuggingFace model cache (BIG)
+api/.cache/
+.cache/
+~/.cache/
+
+# ========================
+# Docker
+# ========================
+*.log
+
+# ========================
+# IDEs
+# ========================
+.vscode/
+.idea/
